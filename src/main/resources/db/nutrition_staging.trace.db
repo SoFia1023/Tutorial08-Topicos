@@ -1,0 +1,16 @@
+2025-09-02 14:21:47.763862-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "[*]nota"
+Syntax error in SQL statement "[*]nota"; SQL statement:
+nota [42000-232]
+2025-09-02 14:44:41.240886-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "[*]nutricionista"
+Syntax error in SQL statement "[*]nutricionista"; SQL statement:
+nutricionista [42000-232]
+2025-09-02 15:10:05.204188-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "[*]medicion"; se esperaba "MERGE"
+Syntax error in SQL statement "[*]medicion"; expected "MERGE"; SQL statement:
+medicion [42001-232]
+2025-09-02 15:10:05.694214-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "[*]medicion"; se esperaba "MERGE"
+Syntax error in SQL statement "[*]medicion"; expected "MERGE"; SQL statement:
+medicion [42001-232]
