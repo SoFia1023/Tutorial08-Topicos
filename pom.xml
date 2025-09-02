@@ -19,7 +19,7 @@
   </properties>
 
   <dependencies>
-    <!-- Web / REST -->
+    <!-- Web -->
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-web</artifactId>
@@ -38,13 +38,11 @@
       <scope>runtime</scope>
     </dependency>
 
-    <!-- Validation (opcional, útil si usas @NotBlank/@Email en el tutorial) -->
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-validation</artifactId>
     </dependency>
 
-    <!-- Test (opcional) -->
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-test</artifactId>
